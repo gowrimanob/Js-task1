@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Operations</title>
+</head>
+<style>
+    body{
+        background-color: rgb(35, 109, 84);
+    }
+    h1 {
+  color: white;
+  text-shadow: 1px 1px 2px black, 0 0 25px rgb(178, 178, 187), 0 0 5px rgb(211, 211, 219);
+}
+    .container{
+        background-color: rgb(129, 189, 189);
+        width: 500px;
+        margin-left: 350px;
+        margin-top: 100px;
+        padding: 70px;
+        border-radius: 15px;
+        align-items: center;
+          box-shadow: 3px 3px 3px 3px rgb(130, 172, 185);
+       
+    }
+    .mainbox{
+        display: flex;
+        text-align: center;
+        
+    }
+.mainbox div{
+    padding-left: 50px;
+}
+button{
+    padding: 10px;
+    background-color: rgb(58, 122, 122);
+    border: 1px solid black;
+    border-radius: 15px;
+    box-shadow: 2px 2px rgb(220, 223, 224);
+
+}
+button:hover{
+    background-color:  rgb(183, 223, 223);;
+}
+input{
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 5px;
+    
+}
+.title{
+  text-align: center;
+  padding-bottom: 20px;
+  color: black;
+  animation-name: myAnimation;
+  animation-duration: 20s;
+}
+
+@keyframes myAnimation {
+  from {color: black;}
+  to {color: yellow;}
+}
+</style>
+
+<body>
+
+    <div class="container">
+        <h1 class="title">Math Arithmetic Operations</h1>
+        <label for="">Value1</label>
+        <input id="val1" type="number" placeholder="Enter the value1">
+        <label for="">Value2</label>
+        <input id="val2" type="number" placeholder="Enter the value2">
+        <br>
+        <br>
+        <br>
+        <!-- <div style="display:flex ; justify-content: space-between; width: 800px;"> -->
+
+        <div class="mainbox">
+        <div>
+            <button onclick="add()">ADD</button>
+             <h1 id="ans1" style="color: green;"></h1>
+        </div>
+        <div>
+            <button onclick="sub()">SUB</button>
+            <h1 id="ans2" style="color: red;"></h1>
+        </div>
+        <div>
+            <button onclick="mul()">MUL</button>
+            <h1 id="ans3" style="color: yellow;"></h1>
+          
+        </div>
+        <div>
+            <button onclick="divide()">DIV</button>
+            <h1 id="ans4" style="color: blue;"></h1>
+    
+           
+        </div>
+        <!-- </div> -->
+        <!-- <div style="display: flex;  justify-content: space-between; width: 800px;"> -->
+       
+        
+            <!-- </div> -->
+        <!-- </div> -->
+    </div>
+</body>
+
+<script>
+
+    function add() {
+        let a = Number(document.getElementById("val1").value);
+        let b = Number(document.getElementById("val2").value);
+        var c = a + b;
+        document.getElementById("ans1").innerHTML = c;
+    }
+
+    function sub() {
+        let a = Number(document.getElementById("val1").value);
+        let b = Number(document.getElementById("val2").value);
+        var c = a - b;
+        document.getElementById("ans2").innerHTML = c;
+    }
+
+    function mul() {
+        let a = Number(document.getElementById("val1").value);
+        let b = Number(document.getElementById("val2").value);
+        var c = a * b;
+        document.getElementById("ans3").innerHTML = c;
+    }
+
+    function divide() {
+        let a = Number(document.getElementById("val1").value);
+        let b = Number(document.getElementById("val2").value);
+        var c = a / b;
+        document.getElementById("ans4").innerHTML = c;
+    }
+
+</script>
+
+</html>
